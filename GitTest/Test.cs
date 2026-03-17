@@ -8,9 +8,16 @@ namespace GitTest
 {
     internal static class Test
     {
-        public static int sumation(int a,int b)
+        //public static int sumation(int a,int b)
+        //{
+        //    return a+b;
+        //}
+        public static int sumation(ref  int a,ref int b,out int v)
         {
-            return a+b;
+            a = ++a;
+            b = ++b;
+            v = a * b;
+            return a + b;
         }
     }
 }
